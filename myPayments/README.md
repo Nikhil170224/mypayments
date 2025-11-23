@@ -27,7 +27,7 @@ Deployed link: [MyPayments App](https://my-payments.vercel.app/)
 
 1. Clone the repository:
 
-    `git clone https://github.com/vaiibhav75/myPayments.git`
+    `git clone https://github.com/Nikhil170224/mypayments.git`
 
 2. Navigate to the project directory:
 
