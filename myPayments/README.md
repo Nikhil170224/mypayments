@@ -2,7 +2,7 @@
 
 This is a simple Payment and Wallet Simulator application built using the MERN stack (MongoDB, Express.js, React.js, Node.js). It allows users to sign up, sign in, view their balance, transfer money, search for other users, and update their profile.
 
-Deployed link: [MyPayments App](https://my-payments.vercel.app/)
+Deployed link: [MyPayments App](https://mypayments-cyan.vercel.app/)
 
 ## Features
 
